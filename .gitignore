@@ -1,0 +1,19 @@
+# Dependencies & build artifacts
+node_modules/
+remotion/node_modules/
+remotion/dist/
+remotion/.remotion/
+
+# Generated renders, previews & extracted reference frames
+remotion/out/
+renders/
+references/*/frames/
+
+# Environment & OS / temp files
+.env
+.env.*
+.DS_Store
+*.log
+*.tmp
+*.swp
+*~

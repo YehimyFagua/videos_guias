@@ -1,0 +1,674 @@
+[
+  {
+    "text": "Sigues",
+    "startMs": 92,
+    "endMs": 431,
+    "timestampMs": 262,
+    "confidence": null
+  },
+  {
+    "text": " perdiendo",
+    "startMs": 484,
+    "endMs": 855,
+    "timestampMs": 670,
+    "confidence": null
+  },
+  {
+    "text": " ventas",
+    "startMs": 887,
+    "endMs": 1173,
+    "timestampMs": 1030,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 1226,
+    "endMs": 1311,
+    "timestampMs": 1269,
+    "confidence": null
+  },
+  {
+    "text": " responder",
+    "startMs": 1311,
+    "endMs": 1755,
+    "timestampMs": 1533,
+    "confidence": null
+  },
+  {
+    "text": " tarde",
+    "startMs": 1830,
+    "endMs": 2063,
+    "timestampMs": 1947,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 2063,
+    "endMs": 2126,
+    "timestampMs": 2095,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 2137,
+    "endMs": 2253,
+    "timestampMs": 2195,
+    "confidence": null
+  },
+  {
+    "text": " chat",
+    "startMs": 2285,
+    "endMs": 2571,
+    "timestampMs": 2428,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 2783,
+    "endMs": 2836,
+    "timestampMs": 2810,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 2889,
+    "endMs": 2974,
+    "timestampMs": 2932,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 2995,
+    "endMs": 3122,
+    "timestampMs": 3059,
+    "confidence": null
+  },
+  {
+    "text": " tienda",
+    "startMs": 3186,
+    "endMs": 3408,
+    "timestampMs": 3297,
+    "confidence": null
+  },
+  {
+    "text": " lenta",
+    "startMs": 3440,
+    "endMs": 3662,
+    "timestampMs": 3551,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 3715,
+    "endMs": 3768,
+    "timestampMs": 3742,
+    "confidence": null
+  },
+  {
+    "text": " espanta",
+    "startMs": 3768,
+    "endMs": 4086,
+    "timestampMs": 3927,
+    "confidence": null
+  },
+  {
+    "text": " clientes",
+    "startMs": 4150,
+    "endMs": 4647,
+    "timestampMs": 4399,
+    "confidence": null
+  },
+  {
+    "text": " En",
+    "startMs": 5403,
+    "endMs": 5530,
+    "timestampMs": 5467,
+    "confidence": null
+  },
+  {
+    "text": " Digitaliza",
+    "startMs": 5583,
+    "endMs": 6112,
+    "timestampMs": 5848,
+    "confidence": null
+  },
+  {
+    "text": " creamos",
+    "startMs": 6165,
+    "endMs": 6494,
+    "timestampMs": 6330,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 6536,
+    "endMs": 6600,
+    "timestampMs": 6568,
+    "confidence": null
+  },
+  {
+    "text": " tienda",
+    "startMs": 6653,
+    "endMs": 6886,
+    "timestampMs": 6770,
+    "confidence": null
+  },
+  {
+    "text": " online",
+    "startMs": 6886,
+    "endMs": 7193,
+    "timestampMs": 7040,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 7193,
+    "endMs": 7246,
+    "timestampMs": 7220,
+    "confidence": null
+  },
+  {
+    "text": " medida",
+    "startMs": 7278,
+    "endMs": 7574,
+    "timestampMs": 7426,
+    "confidence": null
+  },
+  {
+    "text": " desde",
+    "startMs": 7595,
+    "endMs": 7786,
+    "timestampMs": 7691,
+    "confidence": null
+  },
+  {
+    "text": " cero",
+    "startMs": 7818,
+    "endMs": 8189,
+    "timestampMs": 8004,
+    "confidence": null
+  },
+  {
+    "text": " rápida",
+    "startMs": 8496,
+    "endMs": 8994,
+    "timestampMs": 8745,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 9333,
+    "endMs": 9386,
+    "timestampMs": 9360,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 9449,
+    "endMs": 9502,
+    "timestampMs": 9476,
+    "confidence": null
+  },
+  {
+    "text": " estilo",
+    "startMs": 9502,
+    "endMs": 9852,
+    "timestampMs": 9677,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 9862,
+    "endMs": 9883,
+    "timestampMs": 9873,
+    "confidence": null
+  },
+  {
+    "text": " lista",
+    "startMs": 9926,
+    "endMs": 10169,
+    "timestampMs": 10048,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 10233,
+    "endMs": 10392,
+    "timestampMs": 10313,
+    "confidence": null
+  },
+  {
+    "text": " vender",
+    "startMs": 10413,
+    "endMs": 10689,
+    "timestampMs": 10551,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 10689,
+    "endMs": 10773,
+    "timestampMs": 10731,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 10805,
+    "endMs": 10932,
+    "timestampMs": 10869,
+    "confidence": null
+  },
+  {
+    "text": " toque",
+    "startMs": 10943,
+    "endMs": 11133,
+    "timestampMs": 11038,
+    "confidence": null
+  },
+  {
+    "text": " desde",
+    "startMs": 11144,
+    "endMs": 11324,
+    "timestampMs": 11234,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 11324,
+    "endMs": 11388,
+    "timestampMs": 11356,
+    "confidence": null
+  },
+  {
+    "text": " celular",
+    "startMs": 11409,
+    "endMs": 11854,
+    "timestampMs": 11632,
+    "confidence": null
+  },
+  {
+    "text": " Y",
+    "startMs": 12627,
+    "endMs": 12733,
+    "timestampMs": 12680,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 12765,
+    "endMs": 12850,
+    "timestampMs": 12808,
+    "confidence": null
+  },
+  {
+    "text": " mejor",
+    "startMs": 12871,
+    "endMs": 13284,
+    "timestampMs": 13078,
+    "confidence": null
+  },
+  {
+    "text": " incluye",
+    "startMs": 13464,
+    "endMs": 13835,
+    "timestampMs": 13650,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 13898,
+    "endMs": 13951,
+    "timestampMs": 13925,
+    "confidence": null
+  },
+  {
+    "text": " propio",
+    "startMs": 14004,
+    "endMs": 14248,
+    "timestampMs": 14126,
+    "confidence": null
+  },
+  {
+    "text": " Asistente",
+    "startMs": 14248,
+    "endMs": 14703,
+    "timestampMs": 14476,
+    "confidence": null
+  },
+  {
+    "text": " Inteligente",
+    "startMs": 14714,
+    "endMs": 15233,
+    "timestampMs": 14974,
+    "confidence": null
+  },
+  {
+    "text": " veinticuatro",
+    "startMs": 15275,
+    "endMs": 15784,
+    "timestampMs": 15530,
+    "confidence": null
+  },
+  {
+    "text": " siete",
+    "startMs": 15816,
+    "endMs": 16165,
+    "timestampMs": 15991,
+    "confidence": null
+  },
+  {
+    "text": " Cambia",
+    "startMs": 16981,
+    "endMs": 17309,
+    "timestampMs": 17145,
+    "confidence": null
+  },
+  {
+    "text": " precios",
+    "startMs": 17373,
+    "endMs": 17892,
+    "timestampMs": 17633,
+    "confidence": null
+  },
+  {
+    "text": " fotos",
+    "startMs": 18030,
+    "endMs": 18422,
+    "timestampMs": 18226,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 18422,
+    "endMs": 18464,
+    "timestampMs": 18443,
+    "confidence": null
+  },
+  {
+    "text": " promos",
+    "startMs": 18517,
+    "endMs": 18888,
+    "timestampMs": 18703,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 18920,
+    "endMs": 19025,
+    "timestampMs": 18973,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 19047,
+    "endMs": 19100,
+    "timestampMs": 19074,
+    "confidence": null
+  },
+  {
+    "text": " mensaje",
+    "startMs": 19142,
+    "endMs": 19608,
+    "timestampMs": 19375,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 19947,
+    "endMs": 20032,
+    "timestampMs": 19990,
+    "confidence": null
+  },
+  {
+    "text": " minutos",
+    "startMs": 20042,
+    "endMs": 20487,
+    "timestampMs": 20265,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 20508,
+    "endMs": 20540,
+    "timestampMs": 20524,
+    "confidence": null
+  },
+  {
+    "text": " sin",
+    "startMs": 20561,
+    "endMs": 20742,
+    "timestampMs": 20652,
+    "confidence": null
+  },
+  {
+    "text": " pagar",
+    "startMs": 20752,
+    "endMs": 20953,
+    "timestampMs": 20853,
+    "confidence": null
+  },
+  {
+    "text": " recargos",
+    "startMs": 20964,
+    "endMs": 21547,
+    "timestampMs": 21256,
+    "confidence": null
+  },
+  {
+    "text": " Nada",
+    "startMs": 22313,
+    "endMs": 22557,
+    "timestampMs": 22435,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 22599,
+    "endMs": 22620,
+    "timestampMs": 22610,
+    "confidence": null
+  },
+  {
+    "text": " plantillas",
+    "startMs": 22684,
+    "endMs": 23171,
+    "timestampMs": 22928,
+    "confidence": null
+  },
+  {
+    "text": " genéricas",
+    "startMs": 23203,
+    "endMs": 23828,
+    "timestampMs": 23516,
+    "confidence": null
+  },
+  {
+    "text": " Te",
+    "startMs": 24576,
+    "endMs": 24682,
+    "timestampMs": 24629,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 24714,
+    "endMs": 24778,
+    "timestampMs": 24746,
+    "confidence": null
+  },
+  {
+    "text": " entregamos",
+    "startMs": 24778,
+    "endMs": 25265,
+    "timestampMs": 25022,
+    "confidence": null
+  },
+  {
+    "text": " llave",
+    "startMs": 25307,
+    "endMs": 25487,
+    "timestampMs": 25397,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 25487,
+    "endMs": 25583,
+    "timestampMs": 25535,
+    "confidence": null
+  },
+  {
+    "text": " mano",
+    "startMs": 25614,
+    "endMs": 25826,
+    "timestampMs": 25720,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 25879,
+    "endMs": 25975,
+    "timestampMs": 25927,
+    "confidence": null
+  },
+  {
+    "text": " dominio",
+    "startMs": 26028,
+    "endMs": 26441,
+    "timestampMs": 26235,
+    "confidence": null
+  },
+  {
+    "text": " hosting",
+    "startMs": 26684,
+    "endMs": 27267,
+    "timestampMs": 26976,
+    "confidence": null
+  },
+  {
+    "text": " correos",
+    "startMs": 27511,
+    "endMs": 27998,
+    "timestampMs": 27755,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 28019,
+    "endMs": 28072,
+    "timestampMs": 28046,
+    "confidence": null
+  },
+  {
+    "text": " WhatsApp",
+    "startMs": 28114,
+    "endMs": 28464,
+    "timestampMs": 28289,
+    "confidence": null
+  },
+  {
+    "text": " Business",
+    "startMs": 28506,
+    "endMs": 28782,
+    "timestampMs": 28644,
+    "confidence": null
+  },
+  {
+    "text": " conectado",
+    "startMs": 28824,
+    "endMs": 29301,
+    "timestampMs": 29063,
+    "confidence": null
+  },
+  {
+    "text": " Pon",
+    "startMs": 30106,
+    "endMs": 30286,
+    "timestampMs": 30196,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 30297,
+    "endMs": 30371,
+    "timestampMs": 30334,
+    "confidence": null
+  },
+  {
+    "text": " negocio",
+    "startMs": 30392,
+    "endMs": 30731,
+    "timestampMs": 30562,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 30731,
+    "endMs": 30784,
+    "timestampMs": 30758,
+    "confidence": null
+  },
+  {
+    "text": " vender",
+    "startMs": 30805,
+    "endMs": 31038,
+    "timestampMs": 30922,
+    "confidence": null
+  },
+  {
+    "text": " veinticuatro",
+    "startMs": 31070,
+    "endMs": 31610,
+    "timestampMs": 31340,
+    "confidence": null
+  },
+  {
+    "text": " siete",
+    "startMs": 31642,
+    "endMs": 31970,
+    "timestampMs": 31806,
+    "confidence": null
+  },
+  {
+    "text": " Toca",
+    "startMs": 32797,
+    "endMs": 33040,
+    "timestampMs": 32919,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 33040,
+    "endMs": 33104,
+    "timestampMs": 33072,
+    "confidence": null
+  },
+  {
+    "text": " botón",
+    "startMs": 33136,
+    "endMs": 33422,
+    "timestampMs": 33279,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 33453,
+    "endMs": 33485,
+    "timestampMs": 33469,
+    "confidence": null
+  },
+  {
+    "text": " escríbenos",
+    "startMs": 33506,
+    "endMs": 34100,
+    "timestampMs": 33803,
+    "confidence": null
+  },
+  {
+    "text": " hoy",
+    "startMs": 34110,
+    "endMs": 34248,
+    "timestampMs": 34179,
+    "confidence": null
+  }
+]
