@@ -36,8 +36,10 @@ description: Reglas obligatorias de motion graphics, zonas seguras 9:16, protecc
 - Prohibido repetir en pantalla literalmente lo que dice la locución: traduce cada idea a UI real, diagramas o metáforas visuales con comprensión `< 2s`.
 - Prohibido usar orbes neón decorativos sin propósito narrativo o emojis como íconos.
 
-## 7. Versionado no destructivo
-- Cuando el usuario pida corregir o rehacer una escena ya creada, duplica primero el archivo como `NombreEscena_v2.tsx` (o `_v3.tsx`) antes de modificarlo, para poder comparar o revertir sin perder la versión anterior.
+## 7. Versionado con Git (cero carpetas duplicadas)
+- **Una sola carpeta por proyecto de video** dentro de `remotion/src/<nombre-proyecto>/`.
+- **Git es el sistema de versiones:** cada hito aprobado se guarda con `git commit`; las mejoras iterativas se editan directamente sobre los mismos archivos sin duplicar carpetas (`_v2`, `_v3`, `-v4`, etc.) ni composiciones en `Root.tsx`.
+- Solo se permite una carpeta temporal extra si el usuario pide explícitamente comparar dos variantes A/B en paralelo, y debe borrarse apenas se elija la ganadora.
 
 ## 8. Ciclo de QA visual obligatorio en 4 lentes
 - Antes de entregar cualquier render final, ejecuta `node scripts/qa-stills.mjs <CompositionId>` y revisa visualmente los PNG generados en `remotion/out/review/` evaluando los 4 lentes de `motion-bible/references/qa-checklist.md`:

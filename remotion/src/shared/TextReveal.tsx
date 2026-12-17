@@ -59,6 +59,8 @@ export const TextReveal: React.FC<TextRevealProps> = ({
           overflow: 'hidden',
           display: 'inline-block',
           lineHeight: safeLineHeight,
+          paddingBlock: '0.08em',
+          paddingInline: '0.03em',
         }}
       >
         <div
@@ -119,6 +121,8 @@ export const TextReveal: React.FC<TextRevealProps> = ({
               display: 'inline-block',
               overflow: 'hidden',
               lineHeight: safeLineHeight,
+              paddingBlock: '0.08em',
+              paddingInline: '0.02em',
             }}
           >
             <span

@@ -69,6 +69,7 @@ export const CameraRig: React.FC<CameraRigProps> = ({
         transform: `translate3d(${active.x.toFixed(2)}px, ${active.y.toFixed(2)}px, 0) scale(${active.zoom.toFixed(4)})`,
         transformOrigin: 'center center',
         willChange: 'transform',
+        translate: '-10.7px 23.1px'
       }}
     >
       {children}
